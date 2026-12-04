@@ -93,7 +93,7 @@ INSERT INTO donation_item_types (slug, name_es, name_en) VALUES
 ON CONFLICT (slug) DO NOTHING;
 
 INSERT INTO donation_goals (name, goal_kg, is_public)
-SELECT 'Meta principal', 250, true
+SELECT 'Meta principal', 220, true
 WHERE NOT EXISTS (SELECT 1 FROM donation_goals WHERE is_public = true);
 
 CREATE OR REPLACE FUNCTION touch_updated_at()

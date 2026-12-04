@@ -19,7 +19,7 @@ export type GoalProgressCardProps = {
 
 export function GoalProgressCard({
   collectedKilograms,
-  goalKilograms = 250,
+  goalKilograms = 220,
   goalProgress,
   showGoal,
   isEnglish,
