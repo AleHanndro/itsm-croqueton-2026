@@ -107,8 +107,8 @@ export default function DonationPage() {
               title={isEnglish ? 'Bring it to the event' : 'Tr\xE1elo al evento'}
               description={
                 isEnglish
-                  ? 'Saturday, October 26, from 10:00 to 17:00 at the main plaza of the Higher Technological Institute.'
-                  : 'S\xE1bado 26 de octubre, de 10:00 a 17:00 h, en la explanada principal del Instituto Tecnol\xF3gico Superior.'
+                  ? 'Friday, December 4th, from 12:00 to 17:00 at the main plaza of the Higher Technological Institute.'
+                  : 'Viernes 04 de diciembre, de 12:00 a 17:00 h, en la explanada principal del Instituto Tecnol\xF3gico Superior.'
               }
               imageSrc={eventDeliveryImage}
               imageAlt={

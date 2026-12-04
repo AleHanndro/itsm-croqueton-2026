@@ -189,8 +189,8 @@ export function HomeRescueSection({
             <EventDetailItem
               badgeTone="accent"
               badge="26"
-              title={isEnglish ? 'Saturday, October 26' : 'S\xE1bado 26 de octubre'}
-              subtitle={isEnglish ? '10:00 to 17:00' : 'De 10:00 a 17:00 h'}
+              title={isEnglish ? 'Friday, December 4th' : 'Viernes 04 de diciembre'}
+              subtitle={isEnglish ? '12:00 to 17:00' : 'De 12:00 a 17:00 h'}
             />
             <EventDetailItem
               badgeTone="ink"
@@ -350,8 +350,8 @@ export function SiteFooter({ isEnglish }: { isEnglish: boolean }) {
           <strong className="mb-1.75 text-small tracking-[0.12em] text-white uppercase">
             {isEnglish ? 'Contact' : 'Contacto'}
           </strong>
-          <a href="mailto:croqueton@tecnologico.edu.mx">croqueton@tecnologico.edu.mx</a>
-          <a href="tel:+0001234567">(000) 123 4567</a>
+          <a href="mailto:walter.manzanilla@itsmotul.edu.mx">walter.manzanilla@itsmotul.edu.mx</a>
+          <a href="tel:+529991634062">(999) 163 4062</a>
         </div>
         <div className="flex items-center gap-3.25 justify-self-end tablet:justify-self-start">
           <span className="grid size-14 place-items-center rounded-circle border-2 border-brand font-black text-brand">
